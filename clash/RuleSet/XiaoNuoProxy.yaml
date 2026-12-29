@@ -22803,6 +22803,7 @@ payload:
   - DOMAIN-SUFFIX,steemit.com
   - DOMAIN-SUFFIX,steezylist.com
   - DOMAIN-SUFFIX,steganos.com
+  - DOMAIN-SUFFIX,stel.com
   - DOMAIN-SUFFIX,stellasora.global
   - DOMAIN-SUFFIX,stellasora.jp
   - DOMAIN-SUFFIX,stepdaughter.love
@@ -24762,6 +24763,7 @@ payload:
   - DOMAIN-SUFFIX,v2.hysteria.network
   - DOMAIN-SUFFIX,v2ex.co
   - DOMAIN-SUFFIX,v2ex.com
+  - DOMAIN-SUFFIX,v2ex.pro
   - DOMAIN-SUFFIX,v2fly.org
   - DOMAIN-SUFFIX,v2ph.com
   - DOMAIN-SUFFIX,v2ray.com
@@ -27642,11 +27644,16 @@ payload:
   - DOMAIN-SUFFIX,youtube.co.id
   - DOMAIN-SUFFIX,youtube.co.il
   - DOMAIN-SUFFIX,youtube.co.in
+  - DOMAIN-SUFFIX,youtube.co.it
   - DOMAIN-SUFFIX,youtube.co.jp
   - DOMAIN-SUFFIX,youtube.co.ke
   - DOMAIN-SUFFIX,youtube.co.kr
   - DOMAIN-SUFFIX,youtube.co.ma
+  - DOMAIN-SUFFIX,youtube.co.me
+  - DOMAIN-SUFFIX,youtube.co.ni
+  - DOMAIN-SUFFIX,youtube.co.nl
   - DOMAIN-SUFFIX,youtube.co.nz
+  - DOMAIN-SUFFIX,youtube.co.rs
   - DOMAIN-SUFFIX,youtube.co.th
   - DOMAIN-SUFFIX,youtube.co.tz
   - DOMAIN-SUFFIX,youtube.co.ug
@@ -27664,6 +27671,7 @@ payload:
   - DOMAIN-SUFFIX,youtube.com.br
   - DOMAIN-SUFFIX,youtube.com.by
   - DOMAIN-SUFFIX,youtube.com.co
+  - DOMAIN-SUFFIX,youtube.com.cy
   - DOMAIN-SUFFIX,youtube.com.do
   - DOMAIN-SUFFIX,youtube.com.ec
   - DOMAIN-SUFFIX,youtube.com.ee
@@ -27677,6 +27685,7 @@ payload:
   - DOMAIN-SUFFIX,youtube.com.hr
   - DOMAIN-SUFFIX,youtube.com.jm
   - DOMAIN-SUFFIX,youtube.com.jo
+  - DOMAIN-SUFFIX,youtube.com.kh
   - DOMAIN-SUFFIX,youtube.com.kw
   - DOMAIN-SUFFIX,youtube.com.lb
   - DOMAIN-SUFFIX,youtube.com.lv
@@ -27709,6 +27718,7 @@ payload:
   - DOMAIN-SUFFIX,youtube.cz
   - DOMAIN-SUFFIX,youtube.de
   - DOMAIN-SUFFIX,youtube.dk
+  - DOMAIN-SUFFIX,youtube.ec
   - DOMAIN-SUFFIX,youtube.ee
   - DOMAIN-SUFFIX,youtube.es
   - DOMAIN-SUFFIX,youtube.fi
@@ -27717,8 +27727,10 @@ payload:
   - DOMAIN-SUFFIX,youtube.gr
   - DOMAIN-SUFFIX,youtube.gt
   - DOMAIN-SUFFIX,youtube.hk
+  - DOMAIN-SUFFIX,youtube.hn
   - DOMAIN-SUFFIX,youtube.hr
   - DOMAIN-SUFFIX,youtube.hu
+  - DOMAIN-SUFFIX,youtube.id
   - DOMAIN-SUFFIX,youtube.ie
   - DOMAIN-SUFFIX,youtube.in
   - DOMAIN-SUFFIX,youtube.iq
@@ -27729,6 +27741,7 @@ payload:
   - DOMAIN-SUFFIX,youtube.kr
   - DOMAIN-SUFFIX,youtube.kz
   - DOMAIN-SUFFIX,youtube.la
+  - DOMAIN-SUFFIX,youtube.li
   - DOMAIN-SUFFIX,youtube.lk
   - DOMAIN-SUFFIX,youtube.lt
   - DOMAIN-SUFFIX,youtube.lu
@@ -27770,6 +27783,7 @@ payload:
   - DOMAIN-SUFFIX,youtube.ug
   - DOMAIN-SUFFIX,youtube.uy
   - DOMAIN-SUFFIX,youtube.vn
+  - DOMAIN-SUFFIX,youtubebrandcast.com
   - DOMAIN-SUFFIX,youtubecisco.com
   - DOMAIN-SUFFIX,youtubeeducation.com
   - DOMAIN-SUFFIX,youtubefanfest.com
@@ -27782,6 +27796,8 @@ payload:
   - DOMAIN-SUFFIX,youtubego.in
   - DOMAIN-SUFFIX,youtubekids.com
   - DOMAIN-SUFFIX,youtubemobilesupport.com
+  - DOMAIN-SUFFIX,youtubemusic.com
+  - DOMAIN-SUFFIX,youtubetv.com
   - DOMAIN-SUFFIX,youversion.com
   - DOMAIN-SUFFIX,youversionapi.com
   - DOMAIN-SUFFIX,youwin.com
